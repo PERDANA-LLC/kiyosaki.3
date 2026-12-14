@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best of Robert Kiyosaki: Why the Dollar Is Dying and What Comes Next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #040914;
+      --bg-navy: #081226;
+      --bg-indigo: #0d1f3d;
+      --bg-card: rgba(13, 28, 54, 0.72);
+      --bg-card-hover: rgba(18, 38, 72, 0.88);
+      --border-subtle: rgba(100, 160, 255, 0.16);
+      --border-glow: rgba(56, 189, 248, 0.42);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-cyan: #38bdf8;
+      --accent-cyan-soft: rgba(56, 189, 248, 0.14);
+      --accent-gold: #fbbf24;
+      --accent-gold-soft: rgba(251, 191, 36, 0.14);
+      --accent-silver: #e2e8f0;
+      --accent-silver-soft: rgba(226, 232, 240, 0.14);
+      --accent-btc: #f97316;
+      --accent-btc-soft: rgba(249, 115, 22, 0.14);
+      --accent-danger: #f43f5e;
+      --accent-danger-soft: rgba(244, 63, 94, 0.14);
+      --accent-emerald: #34d399;
+      --base-font-size: 16px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    html.large-text {
+      --base-font-size: 18.5px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: var(--base-font-size);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      line-height: 1.65;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.11) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(30, 64, 175, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 50% 65%, rgba(14, 116, 144, 0.12) 0%, transparent 50%),
+        linear-gradient(165deg, #030712 0%, #071329 38%, #0b1d3a 72%, #050c1a 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sticky Top Navigation & Reading Progress */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(5, 11, 24, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      box-shadow: 0 0 10px var(--accent-gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.42rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #fff;
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    .font-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(15, 31, 61, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .font-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.32rem 0.68rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .font-btn.active {
+      background: var(--accent-cyan);
+      color: #040914;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 4rem 0 3rem;
+      position: relative;
+    }
+
+    .hero-panel {
+      background: linear-gradient(145deg, rgba(13, 31, 63, 0.82) 0%, rgba(7, 18, 38, 0.92) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 24px;
+      padding: 2.75rem 2.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-panel::after {
+      content: "";
+      position: absolute;
+      top: -90px;
+      right: -90px;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.14) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-cyan {
+      background: var(--accent-cyan-soft);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .badge-gold {
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+      border: 1px solid rgba(251, 191, 36, 0.3);
+    }
+
+    .badge-slate {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-secondary);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.1rem;
+      background: linear-gradient(135deg, #ffffff 15%, #bae6fd 65%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 72ch;
+      margin-bottom: 2rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .metric-box {
+      background: rgba(5, 12, 26, 0.55);
+      border: 1px solid rgba(100, 160, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+    }
+
+    .metric-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-val {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .metric-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 0.15rem;
+    }
+
+    /* Section Headings */
+    section {
+      padding: 2.75rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 1.85rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-cyan);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 68ch;
+      font-size: 0.98rem;
+    }
+
+    /* Executive Summary Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      backdrop-filter: blur(12px);
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-glow);
+      background: var(--bg-card-hover);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .icon-pill {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-cyan-soft);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      flex-shrink: 0;
+    }
+
+    .icon-pill.gold {
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+      border-color: rgba(251, 191, 36, 0.28);
+    }
+
+    .icon-pill.danger {
+      background: var(--accent-danger-soft);
+      color: var(--accent-danger);
+      border-color: rgba(244, 63, 94, 0.28);
+    }
+
+    .timestamp-link {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .timestamp-link:hover {
+      background: rgba(56, 189, 248, 0.22);
+    }
+
+    .glass-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 1.15rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+    }
+
+    .bullet-list.gold-dots li::before {
+      background: var(--accent-gold);
+    }
+
+    /* Guest Perspectives Split */
+    .guest-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .guest-card {
+      background: linear-gradient(160deg, rgba(13, 31, 63, 0.85) 0%, rgba(8, 18, 38, 0.92) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      position: relative;
+    }
+
+    .guest-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .guest-role {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-gold);
+      margin-bottom: 0.25rem;
+    }
+
+    .guest-name {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .sub-block {
+      margin-top: 1.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px dashed rgba(148, 163, 184, 0.2);
+    }
+
+    .sub-block h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sequence-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      padding: 0.85rem;
+      background: rgba(4, 9, 20, 0.55);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(251, 191, 36, 0.22);
+    }
+
+    .seq-step {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.35rem 0.7rem;
+      border-radius: 8px;
+      background: rgba(251, 191, 36, 0.14);
+      color: #fde68a;
+    }
+
+    .seq-arrow {
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    /* 7 Pillars Accordion / Readable Breakdown */
+    .pillars-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .pillar-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .pillar-item.open {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .pillar-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: #fff;
+      padding: 1.2rem 1.45rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .pillar-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.95rem;
+    }
+
+    .pillar-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pillar-heading {
+      font-size: 1.06rem;
+      font-weight: 600;
+    }
+
+    .pillar-chevron {
+      color: var(--text-muted);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .pillar-item.open .pillar-chevron {
+      transform: rotate(180deg);
+      color: var(--accent-cyan);
+    }
+
+    .pillar-body {
+      display: none;
+      padding: 0 1.45rem 1.45rem 1.45rem;
+      border-top: 1px solid rgba(100, 160, 255, 0.1);
+    }
+
+    .pillar-item.open .pillar-body {
+      display: block;
+    }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1.1rem;
+    }
+
+    .pillar-box {
+      background: rgba(4, 10, 22, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1.05rem;
+    }
+
+    .pillar-box-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+
+    .label-idea { color: var(--accent-cyan); }
+    .label-exp { color: #a5b4fc; }
+    .label-ex { color: var(--accent-gold); }
+    .label-act { color: var(--accent-emerald); }
+
+    .pillar-box p {
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+    }
+
+    /* Actionable Checklist */
+    .checklist-card {
+      margin-top: 2rem;
+      background: linear-gradient(135deg, rgba(14, 34, 68, 0.88), rgba(8, 19, 40, 0.94));
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 1.85rem;
+    }
+
+    .checklist-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      background: rgba(4, 10, 22, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+
+    .check-item:hover {
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .check-item.checked {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .check-box {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 2px solid var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .check-item.checked .check-box {
+      background: var(--accent-emerald);
+      border-color: var(--accent-emerald);
+      color: #040914;
+    }
+
+    .check-text {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .check-item.checked .check-text {
+      color: #fff;
+    }
+
+    /* Case Study & Interactive Simulator */
+    .simulator-shell {
+      background: linear-gradient(155deg, rgba(12, 28, 56, 0.9) 0%, rgba(5, 12, 26, 0.96) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 22px;
+      padding: 2rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.35rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 1.75rem;
+    }
+
+    .control-group {
+      background: rgba(4, 10, 22, 0.6);
+      border: 1px solid rgba(100, 160, 255, 0.16);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+    }
+
+    .control-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+    }
+
+    .control-label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .control-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent-cyan);
+      cursor: pointer;
+      height: 6px;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.25);
+    }
+
+    .preset-row {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 1.25rem;
+    }
+
+    .reset-btn {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 999px;
+      padding: 0.38rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .reset-btn:hover {
+      background: rgba(56, 189, 248, 0.24);
+    }
+
+    /* Visual Bar Chart */
+    .bars-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      margin-bottom: 2rem;
+    }
+
+    .asset-bar-row {
+      background: rgba(5, 11, 24, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1.15rem;
+    }
+
+    .asset-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .asset-name {
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .asset-rate {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .asset-numbers {
+      display: flex;
+      gap: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86rem;
+    }
+
+    .num-nominal {
+      color: var(--text-secondary);
+    }
+
+    .num-real {
+      font-weight: 700;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-nominal {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      opacity: 0.28;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .bar-real {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Responsive Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: rgba(4, 9, 20, 0.65);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: rgba(13, 31, 63, 0.9);
+      color: var(--text-secondary);
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    td {
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid rgba(100, 160, 255, 0.09);
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .formula-note {
+      margin-top: 1.35rem;
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-md);
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: space-between;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(3, 7, 18, 0.85);
+      padding: 2.5rem 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .source-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent-cyan);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      transition: all 0.2s ease;
+    }
+
+    .source-btn:hover {
+      background: rgba(56, 189, 248, 0.2);
+      color: #fff;
+    }
+
+    @media (max-width: 680px) {
+      .hero-panel {
+        padding: 1.75rem 1.35rem;
+      }
+      .simulator-shell {
+        padding: 1.35rem;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header with Reading Progress -->
+  <header class="top-bar">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="nav-inner">
+      <a href="#top" class="brand-tag">
+        <span class="brand-dot"></span>
+        <span>Macro Briefing • TONA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Section Navigation">
+        <a href="#summary">Core Thesis</a>
+        <a href="#guests">Guest Insights</a>
+        <a href="#pillars">7 Pillars</a>
+        <a href="#checklist">Action Plan</a>
+        <a href="#simulator">Case Study</a>
+      </nav>
+
+      <div class="font-toggle" role="group" aria-label="Text Size">
+        <button type="button" class="font-btn active" id="btnStandard" onclick="setFontSize('standard')">A</button>
+        <button type="button" class="font-btn" id="btnLarge" onclick="setFontSize('large')">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-panel">
+        <div class="meta-badges">
+          <span class="badge badge-cyan">Business / Finance</span>
+          <span class="badge badge-gold">Robert T. Kiyosaki • Harry Dent • Rick Rule</span>
+          <span class="badge badge-slate">Created Oct 22, 2025</span>
+        </div>
+
+        <h1>Best of Robert Kiyosaki: Why the Dollar Is Dying and What Comes Next</h1>
+        <p class="hero-lead">
+          A structured intelligence briefing examining fiat currency debasement, the US pension vulnerability, demographic shifts, and how tangible assets—gold, silver, and Bitcoin—compare against inflation over a 10-year horizon.
+        </p>
+
+        <div class="hero-metrics">
+          <div class="metric-box">
+            <div class="metric-label">Money Creation Pace</div>
+            <div class="metric-val mono">~$1T / 90 Days</div>
+            <div class="metric-sub">Fueled by US Treasury bond issuance</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Annual USD Erosion</div>
+            <div class="metric-val mono" style="color: var(--accent-danger);">5% – 10% / yr</div>
+            <div class="metric-sub">Purchasing power decline via inflation</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Gold 25-Yr Compound</div>
+            <div class="metric-val mono" style="color: var(--accent-gold);">~9.0% / yr</div>
+            <div class="metric-sub">$300 (2000) to $3,400+ benchmark</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">10-Yr Cash Retention</div>
+            <div class="metric-val mono" style="color: var(--accent-cyan);">50.8% Real</div>
+            <div class="metric-sub">$100k drops to $50,837 at 7% inflation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Concise Summary & Core Thesis -->
+    <section id="summary">
+      <div class="section-header">
+        <span class="section-eyebrow">Executive Summary</span>
+        <h2 class="section-title">Six Pillars of the Monetary Shift</h2>
+        <p class="section-desc">
+          Key arguments from the briefing, indexed with direct timestamps to the source discussion.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill danger">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=16s" target="_blank" rel="noopener">00:00:16</a>
+            </div>
+            <h3>America's "Fake Money" & Financial Planners</h3>
+            <ul class="bullet-list">
+              <li>America's number one export is "fake money"—currency printed and distributed through traditional financial planners.</li>
+              <li>US Treasury bonds enable continuous money printing (~$1 trillion every 90 days), which pensions and planners buy while labeling them "safe."</li>
+              <li>The Boomer generation faces severe exposure from blindly trusting conventional financial advice and paper promises.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V18h-2v-1.07A4 4 0 0 1 8 13h2a2 2 0 0 0 4 0c0-1.1-.9-2-2-2a4 4 0 0 1-1-7.87V2h2v1.13A4 4 0 0 1 16 7h-2a2 2 0 0 0-4 0c0 1.1.9 2 2 2a4 4 0 0 1 1 7.93z"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=131s" target="_blank" rel="noopener">00:02:11</a>
+            </div>
+            <h3>The Impact of AI and Bitcoin</h3>
+            <ul class="bullet-list">
+              <li>Artificial intelligence is rapidly displacing traditional white-collar professions, including attorneys and accountants.</li>
+              <li>Bitcoin is positioned as "real money" in a world saturated with fake fiat currency, offering a stronger long-term hedge than the US dollar.</li>
+              <li>Steadily declining dollar purchasing power makes holding cash reserves increasingly undesirable.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill danger">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=241s" target="_blank" rel="noopener">00:04:01</a>
+            </div>
+            <h3>The Pension Crisis & Mismanagement</h3>
+            <ul class="bullet-list">
+              <li>The US pension industry suffers from underfunded "fake pensions" and systemic financial mismanagement.</li>
+              <li>Public-sector operations—such as teachers' union, police, and firefighter pension funds—illustrate structural fragility.</li>
+              <li>Kiyosaki founded the <em>Rich Dad Cashflow</em> board game to teach real-world financial mechanics outside traditional schooling.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=420s" target="_blank" rel="noopener">00:07:00</a>
+            </div>
+            <h3>The "Greater Depression" & Preparation</h3>
+            <ul class="bullet-list">
+              <li>The coming downturn—termed the <strong>Greater Depression</strong>—will be defined by a sharp drop in average living standards.</li>
+              <li>Survival and prosperity require producing more than you consume and saving the surplus.</li>
+              <li>Crucially, savings must be stored in tangible, real assets rather than depreciating US dollars.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill gold">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=497s" target="_blank" rel="noopener">00:08:17</a>
+            </div>
+            <h3>The Value of Gold and Silver</h3>
+            <ul class="bullet-list gold-dots">
+              <li>Gold is no longer cheap relative to past decades, yet remains a resilient store of value capable of further appreciation.</li>
+              <li>Silver remains comparatively underpriced and offers strong upside potential during monetary expansion.</li>
+              <li>With the dollar losing 5–10% of its value yearly, holding cash is a guaranteed loss in real terms.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="glass-card">
+          <div>
+            <div class="card-top">
+              <div class="icon-pill gold">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=693s" target="_blank" rel="noopener">00:11:33</a>
+            </div>
+            <h3>Inflation, Spending & Real Estate</h3>
+            <ul class="bullet-list gold-dots">
+              <li>Persistent inflation erodes Boomer 401(k) accounts, often outpacing modest 2–3% nominal market returns.</li>
+              <li>Unchecked government spending and sovereign debt issuance directly drive currency devaluation.</li>
+              <li>While real estate is overpriced in many regions, disciplined investors can still uncover cash-flowing bargains.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Guest Perspectives (Harry Dent & Rick Rule) -->
+    <section id="guests">
+      <div class="section-header">
+        <span class="section-eyebrow">Expert Dialogues</span>
+        <h2 class="section-title">Demographics & Precious Metals Cycles</h2>
+        <p class="section-desc">
+          Specialized economic forecasting from Harry Dent and resource-market insights from Rick Rule.
+        </p>
+      </div>
+
+      <div class="guest-grid">
+        <!-- Harry Dent -->
+        <div class="guest-card">
+          <div class="guest-header">
+            <div>
+              <div class="guest-role">Demographic Economist</div>
+              <h3 class="guest-name">Harry Dent</h3>
+            </div>
+            <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=866s" target="_blank" rel="noopener">00:14:26</a>
+          </div>
+
+          <ul class="bullet-list">
+            <li><strong>Creditor to Debtor Shift:</strong> The United States has transitioned from the world's wealthiest creditor nation to its largest debtor, relying heavily on money printing.</li>
+            <li><strong>Lifecycle Spending Curves:</strong> Consumer spending follows predictable age-driven waves; as the massive Baby Boom generation ages out of peak spending years, aggregate demand slows.</li>
+          </ul>
+
+          <div class="sub-block">
+            <h4>
+              <span>Global Demographic Divergence</span>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=1420s" target="_blank" rel="noopener">00:23:40</a>
+            </h4>
+            <ul class="bullet-list">
+              <li><strong>North America & Northern Europe:</strong> Maintain healthier demographic profiles compared to East Asia (Japan, South Korea, China).</li>
+              <li><strong>Immigration Buffer:</strong> While affluence in East Asia depressed birth rates and slowed growth, the US, Australia, and New Zealand benefit from stronger immigration inflows that help forecast future booms and busts.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Rick Rule -->
+        <div class="guest-card">
+          <div class="guest-header">
+            <div>
+              <div class="guest-role">Natural Resource & Mining Investor</div>
+              <h3 class="guest-name">Rick Rule</h3>
+            </div>
+            <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=1539s" target="_blank" rel="noopener">00:25:39</a>
+          </div>
+
+          <ul class="bullet-list gold-dots">
+            <li><strong>"Not Getting Poor Slowly":</strong> Gold serves as a universal store of value, delivering roughly a <strong>9% compounded annual return over 25 years</strong>.</li>
+            <li><strong>Historical Price Expansion:</strong> Gold climbed from ~$300/oz in 2000 to $3,400/oz, while silver rose from ~$1/oz to $38/oz—rewarding savers who exited fiat early.</li>
+          </ul>
+
+          <div class="sub-block">
+            <h4>
+              <span>Precious Metals Bull Market Sequence</span>
+              <a class="timestamp-link" href="https://www.youtube.com/watch?v=-GoNkMdt7nU&t=1985s" target="_blank" rel="noopener">00:33:05</a>
+            </h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              Because the gold sector is relatively small, heavy capital inflows force generalist investors to rotate down the capitalization chain into silver:
+            </p>
+            <div class="sequence-flow" aria-label="Bull market sequence">
+              <span class="seq-step">1. Physical Gold & Fear Buyers</span>
+              <span class="seq-arrow">→</span>
+              <span class="seq-step">2. Gold Producers & Equities</span>
+              <span class="seq-arrow">→</span>
+              <span class="seq-step">3. Generalists Rotate to Silver</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Comprehensive 7-Pillar Guide & Actionable Checklist -->
+    <section id="pillars">
+      <div class="section-header">
+        <span class="section-eyebrow">Kiyosaki Framework</span>
+        <h2 class="section-title">Comprehensive 7-Point Understanding & Playbook</h2>
+        <p class="section-desc">
+          Expand each principle below to review the core thesis, real-world example, and concrete steps to protect purchasing power.
+        </p>
+      </div>
+
+      <div class="pillars-container" id="pillarsList">
+        <!-- Populated via JS for clean maintainability -->
+      </div>
+
+      <!-- Interactive 6-Point Actionable Checklist -->
+      <div class="checklist-card" id="checklist">
+        <div class="checklist-header">
+          <div>
+            <span class="section-eyebrow" style="color: var(--accent-emerald); margin-bottom: 0.2rem;">Personal Readiness Tracker</span>
+            <h3 style="font-size: 1.3rem; color: #fff;">6-Point Actionable Wealth Defense Checklist</h3>
+          </div>
+          <span class="badge badge-cyan mono" id="checkCounter">0 / 6 Completed</span>
+        </div>
+
+        <div class="checklist-grid" id="checklistGrid">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Reverse-Engineered Case Study & Interactive Simulator -->
+    <section id="simulator">
+      <div class="section-header">
+        <span class="section-eyebrow">Quantitative Reverse Engineering</span>
+        <h2 class="section-title">10-Year Purchasing Power & Asset Case Study</h2>
+        <p class="section-desc">
+          Explore how $100,000 performs across Cash, Stocks, Gold, Silver, and Bitcoin when adjusted for inflation. Adjust the sliders below to stress-test different inflation and time-horizon scenarios.
+        </p>
+      </div>
+
+      <div class="simulator-shell">
+        <div class="preset-row">
+          <button type="button" class="reset-btn" onclick="resetSimulator()">Reset to Book Case Study ($100k • 7% Inflation • 10 Yrs)</button>
+        </div>
+
+        <div class="controls-grid">
+          <div class="control-group">
+            <div class="control-top">
+              <label class="control-label" for="inputPrincipal">Initial Savings</label>
+              <span class="control-value" id="valPrincipal">$100,000</span>
+            </div>
+            <input type="range" id="inputPrincipal" min="10000" max="500000" step="5000" value="100000" oninput="updateSimulator()" />
+          </div>
+
+          <div class="control-group">
+            <div class="control-top">
+              <label class="control-label" for="inputInflation">Annual Inflation Rate</label>
+              <span class="control-value" id="valInflation" style="color: var(--accent-danger);">7.0%</span>
+            </div>
+            <input type="range" id="inputInflation" min="2" max="15" step="0.5" value="7" oninput="updateSimulator()" />
+          </div>
+
+          <div class="control-group">
+            <div class="control-top">
+              <label class="control-label" for="inputYears">Investment Horizon</label>
+              <span class="control-value" id="valYears">10 Years</span>
+            </div>
+            <input type="range" id="inputYears" min="1" max="25" step="1" value="10" oninput="updateSimulator()" />
+          </div>
+        </div>
+
+        <!-- Dynamic Visual Bars -->
+        <div class="bars-wrapper" id="barsContainer"></div>
+
+        <!-- Detailed Numerical Table -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Asset Class</th>
+                <th>Assumed Annual Return</th>
+                <th>Nominal Future Value</th>
+                <th>Real Value (Inflation-Adjusted)</th>
+                <th>Net Purchasing Power Change</th>
+                <th>Strategic Role</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="formula-note">
+          <div>
+            <strong>Formula Used:</strong>
+            <span class="mono">Real Value = Principal × (1 + r)ⁿ ÷ (1 + i)ⁿ</span>
+          </div>
+          <div>
+            <span style="opacity: 0.75;">Faded bar = Nominal Value • Solid bar = Inflation-Adjusted Real Value</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <div>
+          <strong style="color: #fff;">Best of Robert Kiyosaki: Why the Dollar Is Dying and What Comes Next</strong>
+          <p style="margin-top: 0.2rem;">Compiled summary, analytical framework, and quantitative case study.</p>
+        </div>
+        <a class="source-btn" href="https://www.youtube.com/watch?v=-GoNkMdt7nU" target="_blank" rel="noopener">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <span>Watch Source Video</span>
+        </a>
+      </div>
+      <p style="font-size: 0.78rem; color: var(--text-muted);">
+        Disclaimer: This interactive briefing is an educational synthesis of the attached document and reflects the views of Robert T. Kiyosaki, Harry Dent, and Rick Rule. Historical and illustrative return assumptions (such as 20% for Bitcoin or 12% for silver) involve substantial volatility and risk and do not constitute personalized financial advice.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Data for the 7 Pillars
+    const pillarsData = [
+      {
+        num: "01",
+        title: "The Decline of the US Dollar and \"Fake Money\"",
+        idea: "The US dollar is losing value rapidly due to excessive money printing (~$1 trillion every 90 days), which Kiyosaki calls \"fake money.\"",
+        explanation: "US Treasury bond issuance enables continuous currency creation. Financial planners and pension funds buy these bonds while assuring clients they are safe—even though systemic risk makes nothing truly safe.",
+        example: "Baby Boomers trusted traditional pensions and financial planners, leaving many exposed to mismanaged funds and eroding purchasing power.",
+        advice: "Question conventional \"safe\" bond-heavy portfolios and recognize how Treasury-backed money printing dilutes fiat currency."
+      },
+      {
+        num: "02",
+        title: "The Pension Crisis and Financial Mismanagement",
+        idea: "Many retirement plans are \"fake pensions\" plagued by underfunding, corruption, and systemic mismanagement.",
+        explanation: "Public-sector union funds—including teachers, firefighters, and police—highlight a broader systemic vulnerability where workers rely on institutional promises they do not control.",
+        example: "Teachers' union pensions and similar large institutional plans face structural shortfalls that threaten retiree security.",
+        advice: "Self-educate financially rather than outsourcing your future blindly. Use experiential tools like the Rich Dad Cashflow game to understand real cash flow."
+      },
+      {
+        num: "03",
+        title: "Inflation and the Impact on Savings",
+        idea: "Inflation erodes US dollar purchasing power at 5–10% per year, turning traditional cash savings into a guaranteed loss.",
+        explanation: "Massive government spending and debt expansion fuel persistent inflation that quietly confiscates wealth from 401(k)s and fixed-income accounts.",
+        example: "Even if a conservative stock or bond portfolio yields 2–3% annually, 7% inflation leaves the investor poorer in real purchasing power.",
+        advice: "Stop saving in dollars. Focus on producing more than you consume and storing the surplus in real, inflation-resistant assets."
+      },
+      {
+        num: "04",
+        title: "Real Assets: Gold and Silver as Safe Havens",
+        idea: "Gold and silver are true stores of value. Gold offers long-term stability (~9% 25-year compounded return), while silver remains undervalued.",
+        explanation: "Precious metals cannot be printed by central banks. In bull cycles, capital flows from physical gold into mining stocks and eventually into silver.",
+        example: "Kiyosaki began buying gold at $40 an ounce and has never sold it, demonstrating long-term wealth preservation across decades.",
+        advice: "Allocate a portion of savings or retirement capital into physical gold and silver to hedge against currency devaluation."
+      },
+      {
+        num: "05",
+        title: "The Role of Bitcoin and Artificial Intelligence",
+        idea: "Bitcoin acts as decentralized \"real money\" alongside gold and silver, while AI transforms traditional employment.",
+        explanation: "AI is rapidly automating white-collar professions such as attorneys and accountants, making passive income and asset ownership more critical than ever.",
+        example: "In an era of unlimited fiat printing, Bitcoin's fixed supply provides an alternative digital store of value outside government control.",
+        advice: "Study and consider prudent allocations to Bitcoin and Ethereum as part of a diversified hedge against fiat currency risk."
+      },
+      {
+        num: "06",
+        title: "Preparing for the Greater Depression",
+        idea: "Kiyosaki warns of a prolonged downturn—the \"Greater Depression\"—marked by a substantial decline in living standards.",
+        explanation: "Aging demographics, extreme sovereign debt, and chronic inflation converge to pressure traditional middle-class lifestyles.",
+        example: "Households dependent solely on wages and dollar-denominated pensions experience the steepest drop in real standard of living.",
+        advice: "Increase personal productivity, produce more than you consume, and convert excess cash flow into tangible assets."
+      },
+      {
+        num: "07",
+        title: "Critique of Traditional Education and Financial Advice",
+        idea: "Conventional schooling trains people for the \"rat race\"—go to school, get a job, save fiat money—without teaching financial literacy.",
+        explanation: "Traditional curricula ignore taxes, debt mechanics, inflation, and asset acquisition, leaving graduates unprepared for monetary regime shifts.",
+        example: "High-earning professionals still lose wealth when they follow outdated advice to hoard cash and rely solely on employer plans.",
+        advice: "Take ownership of your financial education through books, economic research, and simulation games like Cashflow."
+      }
+    ];
+
+    const checklistItems = [
+      "Do not trust traditional financial planners or pensions blindly.",
+      "Avoid saving long-term wealth in US dollars due to 5–10% annual inflation erosion.",
+      "Invest in real assets like physical gold and silver to preserve purchasing power.",
+      "Consider Bitcoin and cryptocurrencies as part of a diversified fiat hedge.",
+      "Produce more than you consume and save the difference in tangible assets.",
+      "Continuously educate yourself financially to escape the traditional 'rat race.'"
+    ];
+
+    const assetsConfig = [
+      {
+        id: "cash",
+        name: "Cash (USD)",
+        rate: 0.00,
+        color: "#f43f5e",
+        role: "Severe loss of purchasing power"
+      },
+      {
+        id: "stocks",
+        name: "Stocks (Conservative 3%)",
+        rate: 0.03,
+        color: "#60a5fa",
+        role: "Slight nominal growth, negative real return"
+      },
+      {
+        id: "gold",
+        name: "Gold (25-Yr Avg 9%)",
+        rate: 0.09,
+        color: "#fbbf24",
+        role: "Strong inflation hedge & wealth preservation"
+      },
+      {
+        id: "silver",
+        name: "Silver (Bull Avg 12%)",
+        rate: 0.12,
+        color: "#e2e8f0",
+        role: "High-upside inflation hedge, higher volatility"
+      },
+      {
+        id: "bitcoin",
+        name: "Bitcoin (Illustrative 20%)",
+        rate: 0.20,
+        color: "#f97316",
+        role: "High risk, high reward digital hedge"
+      }
+    ];
+
+    // Render 7 Pillars Accordion
+    function renderPillars() {
+      const container = document.getElementById("pillarsList");
+      container.innerHTML = pillarsData.map((p, idx) => `
+        <div class="pillar-item ${idx === 0 ? 'open' : ''}" id="pillar-${idx}">
+          <button type="button" class="pillar-trigger" onclick="togglePillar(${idx})" aria-expanded="${idx === 0}">
+            <div class="pillar-title-wrap">
+              <span class="pillar-num">${p.num}</span>
+              <span class="pillar-heading">${p.title}</span>
+            </div>
+            <svg class="pillar-chevron" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="pillar-body">
+            <div class="pillar-grid">
+              <div class="pillar-box">
+                <span class="pillar-box-label label-idea">Key Idea</span>
+                <p>${p.idea}</p>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-box-label label-exp">Explanation</span>
+                <p>${p.explanation}</p>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-box-label label-ex">Real-World Example</span>
+                <p>${p.example}</p>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-box-label label-act">Actionable Advice</span>
+                <p>${p.advice}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function togglePillar(index) {
+      const item = document.getElementById(`pillar-${index}`);
+      const isOpen = item.classList.contains("open");
+      item.classList.toggle("open");
+      item.querySelector(".pillar-trigger").setAttribute("aria-expanded", String(!isOpen));
+    }
+
+    // Render Actionable Checklist
+    const checkedState = new Array(checklistItems.length).fill(false);
+
+    function renderChecklist() {
+      const grid = document.getElementById("checklistGrid");
+      grid.innerHTML = checklistItems.map((text, idx) => `
+        <div class="check-item ${checkedState[idx] ? 'checked' : ''}" onclick="toggleCheck(${idx})" role="checkbox" aria-checked="${checkedState[idx]}" tabindex="0">
+          <span class="check-box">
+            ${checkedState[idx] ? '<svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ''}
+          </span>
+          <span class="check-text">${text}</span>
+        </div>
+      `).join("");
+
+      const count = checkedState.filter(Boolean).length;
+      document.getElementById("checkCounter").textContent = `${count} / ${checklistItems.length} Completed`;
+    }
+
+    function toggleCheck(idx) {
+      checkedState[idx] = !checkedState[idx];
+      renderChecklist();
+    }
+
+    // Formatting Helpers
+    function formatUSD(num) {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 0
+      }).format(num);
+    }
+
+    // Simulator Calculation & Rendering
+    function updateSimulator() {
+      const principal = parseFloat(document.getElementById("inputPrincipal").value);
+      const inflation = parseFloat(document.getElementById("inputInflation").value) / 100;
+      const years = parseInt(document.getElementById("inputYears").value, 10);
+
+      document.getElementById("valPrincipal").textContent = formatUSD(principal);
+      document.getElementById("valInflation").textContent = `${(inflation * 100).toFixed(1)}%`;
+      document.getElementById("valYears").textContent = `${years} ${years === 1 ? 'Year' : 'Years'}`;
+
+      const inflationFactor = Math.pow(1 + inflation, years);
+
+      const results = assetsConfig.map(asset => {
+        const nominal = principal * Math.pow(1 + asset.rate, years);
+        const real = nominal / inflationFactor;
+        const pctChange = ((real - principal) / principal) * 100;
+        return {
+          ...asset,
+          nominal,
+          real,
+          pctChange
+        };
+      });
+
+      const maxVal = Math.max(...results.map(r => r.nominal), principal);
+
+      // Render Visual Bars
+      const barsContainer = document.getElementById("barsContainer");
+      barsContainer.innerHTML = results.map(r => {
+        const nomWidth = Math.min(100, (r.nominal / maxVal) * 100);
+        const realWidth = Math.min(100, (r.real / maxVal) * 100);
+        const sign = r.pctChange >= 0 ? "+" : "";
+        return `
+          <div class="asset-bar-row">
+            <div class="asset-row-head">
+              <div>
+                <span class="asset-name" style="color: ${r.color};">${r.name}</span>
+                <span class="asset-rate">(${(r.rate * 100).toFixed(0)}% annual)</span>
+              </div>
+              <div class="asset-numbers">
+                <span class="num-nominal">Nominal: ${formatUSD(r.nominal)}</span>
+                <span class="num-real" style="color: ${r.color};">Real: ${formatUSD(r.real)} (${sign}${r.pctChange.toFixed(1)}%)</span>
+              </div>
+            </div>
+            <div class="bar-track">
+              <div class="bar-nominal" style="width: ${nomWidth}%; background: ${r.color};"></div>
+              <div class="bar-real" style="width: ${realWidth}%; background: ${r.color};"></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Render Table
+      const tableBody = document.getElementById("tableBody");
+      tableBody.innerHTML = results.map(r => {
+        const sign = r.pctChange >= 0 ? "+" : "";
+        const badgeColor = r.pctChange >= 0 ? "var(--accent-emerald)" : "var(--accent-danger)";
+        return `
+          <tr>
+            <td style="font-weight: 700; color: ${r.color};">${r.name}</td>
+            <td class="mono">${(r.rate * 100).toFixed(1)}%</td>
+            <td class="mono">${formatUSD(r.nominal)}</td>
+            <td class="mono" style="font-weight: 700; color: #fff;">${formatUSD(r.real)}</td>
+            <td class="mono" style="font-weight: 700; color: ${badgeColor};">${sign}${r.pctChange.toFixed(1)}%</td>
+            <td>${r.role}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function resetSimulator() {
+      document.getElementById("inputPrincipal").value = 100000;
+      document.getElementById("inputInflation").value = 7;
+      document.getElementById("inputYears").value = 10;
+      updateSimulator();
+    }
+
+    // Font Size Accessibility Toggle
+    function setFontSize(mode) {
+      const htmlEl = document.documentElement;
+      const btnStd = document.getElementById("btnStandard");
+      const btnLrg = document.getElementById("btnLarge");
+
+      if (mode === "large") {
+        htmlEl.classList.add("large-text");
+        btnLrg.classList.add("active");
+        btnStd.classList.remove("active");
+      } else {
+        htmlEl.classList.remove("large-text");
+        btnStd.classList.add("active");
+        btnLrg.classList.remove("active");
+      }
+    }
+
+    // Reading Progress Bar & Active Section Highlight
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById("progressFill").style.width = `${pct}%`;
+
+      const sections = ["summary", "guests", "pillars", "checklist", "simulator"];
+      const navLinks = document.querySelectorAll(".nav-links a");
+      let current = "";
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && scrollTop >= el.offsetTop - 160) {
+          current = id;
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${current}`);
+      });
+    });
+
+    // Initialize on load
+    window.addEventListener("DOMContentLoaded", () => {
+      renderPillars();
+      renderChecklist();
+      updateSimulator();
+    });
+  </script>
+</body>
+</html>
